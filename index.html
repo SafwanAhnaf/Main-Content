@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+        * {
+            font-family: 'Century Gothic', 'Poppins', 'sans-serif';
+        }
+
+        .pimg1, .pimg2, .pimg3{
+    position:relative;
+    opacity:0.70;
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+.pimg1{
+    background-image:url('image1.jpg');
+    min-height:100%;
+}
+.pimg2{
+    background-image:url('image2.jpg');
+    min-height:400px;
+}
+.pimg3{
+    background-image:url('image3.jpg');
+    min-height:400px;
+}
+.section{
+    text-align:center;
+    padding:50px 80px;
+}
+.section-light{
+    background-color:#f4f4f4;
+    color:#666;
+}
+.section-dark{
+    background-color:#282e34;
+    color:#ddd;
+    border-radius: 10px;
+}
+.ptext{
+    position:absolute;
+    top:50%;
+    width:100%;
+    text-align:center;
+    color:#000;
+    font-size:27px;
+    letter-spacing:8px;
+    text-transform:uppercase;
+}
+.ptext .border{
+    background-color:#111;
+    color:#fff;
+    padding:20px;
+}
+.ptext .border.trans{
+    background-color:transparent;
+}
+@media(max-width:568px){
+    .pimg1, .pimg2, .pimg3{
+        background-attachment:scroll;
+    }
+    img {
+        border-radius: 10px;
+    }
+}
+
+#gameframe {
+    width: 900px;
+    height: 500px;
+    border-radius: 10px;
+}
+
+    </style>
+</head>
+<body>
+<span class="border trans" style="font-size:40px;">
+    <center>Welcome all to this website</center>
+</span><br>
+<section class="section section-dark">
+    <img height="300" src="image1.jpg">
+    <h2>Section One</h2>
+    <p>
+        Web development is the work involved in developing a
+        Web site for the Internet (World Wide Web) or an
+        intranet (a private network).
+    </p>
+</section>
+<br>
+<section class="section section-dark">
+    <img height="300" src="image2.jpg">
+    <h2>Section Two</h2>
+    <p>
+        New York is a major city in the United States, known for its iconic skyline, diverse culture, and landmarks such as Times Square, Central Park, and the Statue of Liberty.
+    </p>
+</section>
+<br>
+<section class="section-dark">
+    <center>
+    <br>
+    <h2>Take a rest</h2>
+    <audio src="CityByNight.mp3" type="audio/mp3" controls></audio>
+    <br>
+    <br>
+    <iframe id="gameframe" src="https://5dd312fa-015f-11ea-ad56-9cb6d0d995f7.poki-gdn.com/3d3c6ad4-0300-4f6a-812f-bfab243090a3/index.html" allow="autoplay; camera; focus-without-user-activation *; monetization; gamepad; keyboard-map *; xr-spatial-tracking; clipboard-write; web-share; accelerometer; magnetometer; gyroscope; microphone *" scrolling="no"></iframe>
+<br>    
+<br>
+</center>
+</section>
+<br>
+<section class="section section-dark">
+    <img height="300" src="image3.jpg">
+    <h2>Section Three</h2>
+    <p>
+        Train is a train. Fun is a fun
+    </p>
+</section>
+</body>
+</html>
